@@ -1,0 +1,6 @@
+INFO:root:Verified sample.csv | SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+ERROR:root:[SECURITY ALERT] Path traversal attempt detected: ../../etc/passwd
+WARNING:root:File not found: C:\Users\laxma\Downloads\practical_exam\Intergrity_verifier_Engine\missing.txt
+INFO:root:Verified sample.csv | SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+ERROR:root:[SECURITY ALERT] Path traversal attempt detected: ../../etc/passwd
+WARNING:root:File not found: C:\Users\laxma\Downloads\practical_exam\Intergrity_verifier_Engine\missing.txt
